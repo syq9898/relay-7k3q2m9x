@@ -12,10 +12,11 @@ jobs:
         with:
           node-version: '20'
       - run: npm i playwright@1.49.1 --no-save && npx playwright install --with-deps chromium
-      - run: node fetch.js
+      - run: xvfb-run -a node fetch.js
       - run: |
           git config user.email action@github.com
           git config user.name github-actions
+          git rm -r --cached node_modules -q || true
           git add -A
           git commit -m "fetched" || true
           git push || true
