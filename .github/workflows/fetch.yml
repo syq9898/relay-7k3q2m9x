@@ -8,11 +8,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '20'
-      - run: npm i playwright@1.49.1 --no-save && npx playwright install --with-deps chromium
-      - run: xvfb-run -a node fetch.js
+      - name: download
+        run: |
+          curl -sS -L -D dl_headers.txt --max-filesize 99000000 -o model_pbr_meshopt.glb "$(cat model_url.txt)" || true
+          ls -la model_pbr_meshopt.glb >> dl_headers.txt || true
+          head -c 500 dl_headers.txt
       - run: |
           git config user.email action@github.com
           git config user.name github-actions
