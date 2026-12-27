@@ -1,0 +1,21 @@
+name: fetch
+on: [push]
+permissions:
+  contents: write
+jobs:
+  fetch:
+    if: "!contains(github.event.head_commit.message, 'fetched')"
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - run: npm i playwright@1.49.1 --no-save && npx playwright install --with-deps chromium
+      - run: node fetch.js
+      - run: |
+          git config user.email action@github.com
+          git config user.name github-actions
+          git add -A
+          git commit -m "fetched" || true
+          git push || true
