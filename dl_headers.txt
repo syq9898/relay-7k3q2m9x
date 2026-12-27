@@ -1,0 +1,22 @@
+HTTP/2 200 
+date: Sun, 27 Dec 2026 21:23:12 GMT
+content-type: binary/octet-stream
+content-length: 56169408
+cf-cache-status: MISS
+accept-ranges: bytes
+cache-control: public, max-age=86400, s-maxage=2678400
+etag: "019e61ab0f683d06704b97eac19a0652-11"
+last-modified: Sun, 27 Dec 2026 20:52:05 GMT
+server: cloudflare
+x-cache: MISS
+x-cache-tier: ORIGIN
+x-amz-id-2: hlIfEUc+/dJk03DxmdPICw3vlO4m+5vHcNExZDTM/oNDJaB5mJprGM0eXg/QNTEn1CzO1ZDIPHE=
+x-amz-request-id: A5WHP6J6FAYNDQWJ
+x-amz-server-side-encryption: AES256
+set-cookie: __cf_bm=c1gUnHVLwXRHrgRDlbzEBGTRJ_4UONJnOV9BRHu2Vao-1798406592.0697033-1.0.1.1-uENQEdR4uyD7aHxL1RkGOs_rDrOQjVQZN8eV__IPW9xyZEjCD3BcE8OuKbbJT_.I3OTAh8fD5aw1kV35A.ydiGDT23tX37dRZiG5ioWlSCacGk43CIRqUZcf0I3odfNi; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=tripo3d.com; Expires=Sun, 27 Dec 2026 21:53:12 GMT
+access-control-allow-headers: *
+access-control-allow-methods: *
+access-control-allow-origin: *
+cf-ray: a70b6290685c0dd9-IAD
+
+-rw-r--r-- 1 runner runner 56169408 Dec 27 21:23 model_pbr_meshopt.glb
